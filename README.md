@@ -33,9 +33,9 @@ This project is a personal web portfolio that brings together different projects
 ## GitHub Pages
 
 You can visit the live project on GitHub Pages:
-https://darseckjr1.github.io/web_project_portfolio_es/
+https://darseckjr1.github.io/web_project_portfolio_en/
 
 ## Repository
 
 The source code is available on GitHub:
-https://github.com/Darseckjr1/web_project_portfolio_es
+https://github.com/Darseckjr1/web_project_portfolio_en
