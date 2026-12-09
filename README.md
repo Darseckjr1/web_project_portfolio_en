@@ -1,46 +1,41 @@
-Nombre del Proyecto
+# Project Name - Portfolio
 
-- Portafolio
+## Description
 
-Descripción
+This project is a personal web portfolio that brings together different projects I built while learning web development. The site includes links to each project so they can be viewed individually.
 
-Este proyecto es un portafolio web personal que reúne diferentes proyectos realizados durante mi aprendizaje en desarrollo web.
+## Technologies Used
 
-El sitio incluye enlaces a los proyectos para poder consultar cada uno de ellos.
-
-- Tecnologías utilizadas
-- HTML semántico
+- Semantic HTML
 - CSS
 - Flexbox
 - CSS Grid
-- Posicionamiento
+- Positioning
 - Font-face
 - Normalize.css
 - Prettier
 - Git Bash
 - GitHub
 
-Características
+## Features
 
-- Diseño responsive para diferentes tamaños de pantalla.
-- Uso de CSS Grid y Flexbox para la distribución de elementos.
-- Tipografías personalizadas.
-- Sección de proyectos con enlaces a cada página.
-- Diseño adaptado a dispositivos móviles.
+- Responsive design for different screen sizes.
+- CSS Grid and Flexbox for layout.
+- Custom typography.
+- Projects section with links to each page.
+- Mobile-friendly design.
 
-Planes de mejora
+## Future Improvements
 
-- Continuar mejorando la adaptación responsive.
-- Agregar nuevos proyectos al portafolio.
+- Keep improving the responsive layout.
+- Add new projects to the portfolio.
 
-GitHub Pages
+## GitHub Pages
 
-Puedes visitar el proyecto publicado en GitHub Pages:
-
+You can visit the live project on GitHub Pages:
 https://darseckjr1.github.io/web_project_portfolio_es/
 
-Repositorio
+## Repository
 
-El código fuente del proyecto está disponible en GitHub:
-
+The source code is available on GitHub:
 https://github.com/Darseckjr1/web_project_portfolio_es
